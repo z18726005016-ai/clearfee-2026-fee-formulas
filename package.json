@@ -1,0 +1,25 @@
+{
+  "name": "clearfee-2026-fee-formulas",
+  "version": "2.0.0",
+  "description": "Zero-dependency 2026 payment processor and marketplace fee calculation engine (PayPal, Wise, Stripe, Payoneer, Etsy, Shopify, Upwork, Fiverr, TikTok Shop, Amazon FBA, Gumroad, Lemon Squeezy).",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "homepage": "https://useclearfee.com/",
+  "keywords": [
+    "paypal-fee-calculator",
+    "wise-fee-calculator",
+    "stripe-fees",
+    "etsy-fee-calculator",
+    "shopify-fees",
+    "upwork-fees",
+    "fiverr-fees",
+    "tiktok-shop-fees",
+    "amazon-fba-calculator",
+    "fx-spread",
+    "fintech"
+  ],
+  "author": "ClearFee <hello@useclearfee.com> (https://useclearfee.com)",
+  "license": "MIT"
+}
